@@ -1,14 +1,15 @@
-//Hoisting is JavaScript’s default behavior of moving declarations to the top of their scope before execution.
-
-console.log(x); // undefined
-var x = 5;
-//What actually happens internally:
-// var x;
-// console.log(x); // undefined
-// x = 5;
-//function declaration 
-greet(); // Works
-
-function greet() {
-  console.log("Hello");
+//function and variable enviorment 
+var x=30;
+a();
+b();
+console.log(x);
+function a(){
+    var x=10;
+    console.log(x);
 }
+
+function b(){
+    var x=20;
+    console.log(x);
+}
+
